@@ -1,222 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Case Study of Project 1</title>
-    <meta name="description" content="Case study page of Project" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pothole reporting and road monitoring web app | Hemanth Sai</title>
+  <meta name="description" content="Case study: a Flask web app where citizens report potholes and road authorities track repairs on a map." />
+  <meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0c1220" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1a33'/%3E%3Crect x='10' y='36' width='44' height='14' rx='3' fill='%23ffd84a'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23ffffff'%3EHS%3C/text%3E%3C/svg%3E" />
+  <script>
+    try {
+      var t = localStorage.getItem('hs-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body>
+  <a class="skip" href="#case">Skip to the case study</a>
+  <header class="site-head">
+    <div class="wrap site-head__row">
+      <a class="brand" href="./index.html">Hemanth Sai</a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="./index.html#work">Work</a>
+        <a href="./index.html#experience">Experience</a>
+        <a href="./index.html#about">About</a>
+        <a href="./index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
 
-    <link rel="stylesheet" href="css/style.css" />
+  <main class="case" id="case">
+    <div class="wrap">
+      <a class="case__back" href="./index.html#work">All work</a>
+      <h1>Pothole reporting and road monitoring web app</h1>
+      <p class="case__context">Andhra University, 2024. Part of the pothole detection system</p>
+      <p class="case__lede">A web application where citizens report potholes and track repairs, and where road authorities see every reported and sensor-detected pothole on one map with the numbers they need to decide what to fix first.</p>
+      <figure class="case__media"><img src="./assets/img/pothole-dashboard.jpg" alt="Dashboard of the pothole detection and data logging system showing 82 total potholes and a pie chart of severity: safe, intermediate and danger" width="1400" height="673" /></figure>
+      <div class="case__body">
+        <div>
+          <section>
+            <h2>What it does</h2>
+            <ul class="rows__points">
+              <li>Citizens report a pothole, upload a photo and follow its repair status.</li>
+              <li>An interactive Leaflet map shows where potholes are, so hotspots are easy to spot.</li>
+              <li>A central dashboard summarises totals, recent detections and severity for road authorities.</li>
+              <li>Readings from the GPS and ultrasonic sensors on the <a class="text-link" href="./project-2.html">detection robot</a> feed the same data.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Why it matters</h2>
+            <p>Road maintenance usually depends on complaints arriving one at a time. Putting citizen reports and sensor detections in one place gives authorities a shared, current picture and gives citizens a way to see that a report led somewhere.</p>
+          </section>
+        </div>
+        <aside>
+          <h2>Built with</h2>
+          <dl class="figures">
+            <div><dt>Backend</dt><dd>Flask</dd></div>
+            <div><dt>Map</dt><dd>Leaflet.js</dd></div>
+            <div><dt>Charts</dt><dd>Chart.js</dd></div>
+            <div><dt>Front end</dt><dd>HTML, CSS, JavaScript</dd></div>
+          </dl>
+          <p class="case__links">
+            <a class="text-link" href="https://github.com/chalumuru-hemanth/pothole-website" target="_blank" rel="noopener">Code on GitHub</a>
+            <a class="text-link" href="./project-2.html">Robot case study</a>
+          </p>
+        </aside>
+      </div>
+    </div>
+  </main>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <header class="header">
-      <div class="header__content">
-        <div class="header__logo-container">
-          <div class="header__logo-img-cont">
-            <img
-              src="./assets/png/Front-profile.jpg"
-              alt="Ram Maheshwari Logo Image"
-              class="header__logo-img"
-            />
-          </div>
-          <span class="header__logo-sub">Chalumuru Hemanth Sai</span>
-        </div>
-        <div class="header__main">
-          <ul class="header__links">
-            <li class="header__link-wrapper">
-              <a href="./index.html" class="header__link"> Home </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#about" class="header__link">About </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#projects" class="header__link">
-                Projects
-              </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#contact" class="header__link"> Contact </a>
-            </li>
-          </ul>
-          <div class="header__main-ham-menu-cont">
-            <img
-              src="./assets/svg/ham-menu.svg"
-              alt="hamburger menu"
-              class="header__main-ham-menu"
-            />
-            <img
-              src="./assets/svg/ham-menu-close.svg"
-              alt="hamburger menu close"
-              class="header__main-ham-menu-close d-none"
-            />
-          </div>
-        </div>
-      </div>
-      <div class="header__sm-menu">
-        <div class="header__sm-menu-content">
-          <ul class="header__sm-menu-links">
-            <li class="header__sm-menu-link">
-              <a href="./index.html"> Home </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#about"> About </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#projects"> Projects </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#contact"> Contact </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </header>
-    <section class="project-cs-hero">
-      <div class="project-cs-hero__content">
-        <h1 class="heading-primary">REAL-TIME POTHOLE DETECTION AND ROAD CONDITION MONITORING SYSTEM</h1>
-        <div class="project-cs-hero__info">
-          <!-- <p class="text-primary">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos
-            in numquam incidunt earum quaerat cum fuga, atque similique natus
-            nobis sit 12345678901234567890.
-          </p> -->
-        </div>
-        <div class="project-cs-hero__cta">
-          <a href="#" class="btn btn--bg" target="_blank">Live Link</a>
-        </div>
-      </div>
-    </section>
-    <section class="project-details">
-      <div class="main-container">
-        <div class="project-details__content">
-          <div class="project-details__showcase-img-cont">
-            <img
-              src="./assets/jpeg/dashboard.png"
-              alt="Project Image"
-              class="project-details__showcase-img"
-            />
-          </div>
-          <div class="project-details__content-main">
-            <div class="project-details__desc">
-              <h3 class="project-details__content-title">Project Overview</h3>
-              <p class="project-details__desc-para">
-                I developed a web application for pothole management using Flask, Leaflet.js, and Chart.js,
-                 integrating GPS and ultrasonic sensors for real-time detection.
-                  The app allows citizens to report potholes, upload images, and track repairs.
-                   It features an interactive map for visualizing pothole locations and
-                    a centralized dashboard with data-driven insights to optimize resource allocation.
-                     This solution enhanced citizen engagement and
-                      streamlined collaboration with authorities for more efficient road maintenance.
-              </p>
-              <p class="project-details__desc-para">
-                
-              </p>
-            </div>
-            <div class="project-details__tools-used">
-              <h3 class="project-details__content-title">Tools Used</h3>
-              <div class="skills">
-                <div class="skills__skill">HTML</div>
-                <div class="skills__skill">CSS</div>
-                <div class="skills__skill">JavaScript</div>
-                <div class="skills__skill">Django</div>
-                <div class="skills__skill">Leaflet</div>
-                <div class="skills__skill">GIT</div>
-                <div class="skills__skill">charts</div>
-                <div class="skills__skill">Matplotlib</div>
-                <!-- <div class="skills__skill">Google ADS</div>
-                <div class="skills__skill">Facebook Ads</div>
-                <div class="skills__skill">Android</div>
-                <div class="skills__skill">IOS</div> -->
-              </div>
-            </div>
-            <div class="project-details__links">
-              <h3 class="project-details__content-title">See Live</h3>
-              <!-- <a
-                href="#"
-                class="btn btn--med btn--theme project-details__links-btn"
-                target="_blank"
-                >Live Link</a
-              > -->
-              <a
-                href="https://github.com/chalumuru-hemanth/pothole-website"
-                class="btn btn--med btn--theme-inv project-details__links-btn"
-                target="_blank"
-                >Code Link</a
-              >
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <footer class="main-footer">
-      <div class="main-container">
-        <div class="main-footer__upper">
-          <div class="main-footer__row main-footer__row-1">
-            <h2 class="heading heading-sm main-footer__heading-sm">
-              <span>Social</span>
-            </h2>
-            <div class="main-footer__social-cont">
-              <a target="_blank" rel="noreferrer" href="#">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/linkedin-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="#">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/github-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="#">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/twitter-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="#">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/yt-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="#">
-                <img
-                  class="main-footer__icon main-footer__icon--mr-none"
-                  src="./assets/png/insta-ico.png"
-                  alt="icon"
-                />
-              </a>
-            </div>
-          </div>
-          <div class="main-footer__row main-footer__row-2">
-            <h4 class="heading heading-sm text-lt">Chalumuru Hemanth Sai</h4>
-            <p class="main-footer__short-desc">
-              I hold a Bachelor's degree in Computer Science Engineering from Andhra University and am currently 
-              pursuing my Master's in Data Science at SUNY Albany. My academic background has provided me with a strong
-               foundation in computer science, while my current studies are helping me specialize in data science techniques
-                and technologies. I am passionate about leveraging data to solve real-world problems and am 
-                constantly enhancing my skills in areas such as machine learning, data analysis, and big data technologies.
-            </p>
-          </div>
-        </div>
-      </div>
-    </footer>
-    <script src="./index.js"></script>
-  </body>
+  <footer class="site-foot">
+    <div class="wrap site-foot__row">
+      <p>&copy; <span data-year>2026</span> Chalumuru Hemanth Sai</p>
+      <nav aria-label="Elsewhere">
+        <a href="./index.html">Home</a>
+        <a href="https://www.linkedin.com/in/chalumuru-hemanth-sai-763005223/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/chalumuru-hemanth" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="./assets/site.js"></script>
+</body>
 </html>
