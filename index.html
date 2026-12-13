@@ -85,7 +85,7 @@
       <div class="wrap">
         <div class="section__head">
           <h2>Selected work</h2>
-          <p class="section__intro">The six projects I would show first. The highlighted line on each is the result I'd point to.</p>
+          <p class="section__intro">The seven projects I would show first. The highlighted line on each is the result I'd point to.</p>
         </div>
 
         <article class="project">
@@ -183,6 +183,27 @@
             <p class="receipt"><mark>Benchmarked 8 small local models on held-out, messy and faxed test packets; the one I picked agreed with the answer key 98% of the time, with zero false "evidence found".</mark></p>
             <p class="project__stack">JavaScript, Electron, Ollama (Gemma 4), tesseract.js, pdf.js, Node.js</p>
             <p class="project__links note">Client work, so the code and the app are private.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure>
+            <div class="project__media project__media--video">
+              <video data-loop controls muted loop playsinline preload="metadata" poster="./assets/img/pocketpick.jpg" width="720" height="720" aria-label="PocketPick animation, 9 seconds, no sound: a person walks up to a gas pump, a quiet notification suggests the card that earns 3% on gas, and they pay with it">
+                <source src="./assets/img/pocketpick-loop.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <figcaption class="with-toggle"><span>From the launch video I directed: walk up to the pump, get one quiet tip, pay with the right card.</span> <button class="loop-toggle" type="button" data-loop-toggle hidden>Pause</button></figcaption>
+          </figure>
+          <div>
+            <h3>PocketPick</h3>
+            <p class="project__context">Solo weekend project, December 2026</p>
+            <p class="project__desc">A phone app that knows which credit cards you carry and, when you walk into a store and stay a couple of minutes, shows one quiet notification with the best card to use there. I ran it through every department myself: 22 use cases and a competitor study before any code, a rules engine that treats card rewards as dated, sourced data (categories, excluded stores, caps, rotating quarters, foreign fees), a wallet-style design, and the launch video. It stays silent unless one card is clearly better, and there is no account, no card numbers and no bank login.</p>
+            <p class="receipt"><mark>On-device rules engine with 15 unit tests that pass in four time zones, after I found a bug where days were counted in UTC.</mark></p>
+            <p class="project__stack">TypeScript, React Native, Expo, expo-location geofencing, Vitest</p>
+            <p class="project__links">
+              <a class="text-link" href="./pocketpick/" target="_blank" rel="noopener">Live web demo</a>
+            </p>
           </div>
         </article>
 
